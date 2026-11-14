@@ -1,0 +1,167 @@
+# Claude Workshop — 로드맵
+
+> **대상:** 비개발 실무자(기획·디자인·마케팅·운영)와 그 팀의 리더
+> **형식:** 편마다 레포 하나. 폴더를 열고 슬래시 명령 하나를 입력하면 튜터가 설명 → 실습 → 퀴즈 순으로 진행한다
+> **이 레포의 역할:** 어디서 시작할지 정하고(진단), 편을 고르고, 끝낸 편을 복습한다. 수업 내용은 각 편의 레포에 있다
+
+기능을 쓰는 법에서 끝나지 않는다. 내 작업 환경을 갖추고, 반복 업무 하나를 끝까지 자동화해 돌려 보고, 그것을 팀이 쓰는 표준으로 넘기는 데까지 간다.
+
+---
+
+## 한 장 로드맵
+
+| 단계 | 끝났을 때 손에 남는 것 | 편 | 소요 | 선행 |
+| ---- | ---- | ---- | ---- | ---- |
+| **0. 진단** | 내 시작 편 | 이 레포 — `/self-assessment` | 약 5분 | 없음 |
+| **1. 개인 환경** | Claude Code 설치, 첫 대화 | [Lv.1 — Claude Code를 시작하기 전에](https://github.com/hello-dongil-kim/claude-workshop-lv1) | 약 100분 | Claude 앱을 써 봤다 |
+| | CLAUDE.md, 스킬 1개 | [Lv.2 — Claude Code 확장](https://github.com/hello-dongil-kim/claude-workshop-lv2) | 약 171분 | Lv.1 |
+| **2. 업무 자동화 1개** | 도는 자동화 + 실행 기록 + 전후 비교 | [Lv.3 — 업무 자동화 한 바퀴](https://github.com/hello-dongil-kim/claude-workshop-automation) | 약 165분 + 선택 15분 | Lv.2 |
+| **3. 팀 표준** | 팀 규칙, 배포한 플러그인, 인수시험을 통과한 인계 | [Lv.4 — 팀으로 넘기기](https://github.com/hello-dongil-kim/claude-workshop-team) | 약 110분 + 선택 15분 | Lv.3 |
+
+**선택 분기** — 고른 업무가 쌓인 자료를 읽거나 찾아야 할 때 듣는다. Lv.2 뒤라면 언제든 된다.
+
+| 편 | 끝났을 때 손에 남는 것 | 소요 |
+| ---- | ---- | ---- |
+| [Obsidian — 두 번째 뇌 I](https://github.com/hello-dongil-kim/claude-workshop-obsidian) | Claude가 읽는 Vault와 운영 루프 | 약 82분 + 선택 25분 |
+| [Knowledge — 두 번째 뇌 II](https://github.com/hello-dongil-kim/claude-workshop-knowledge) | 의미 검색과 주제 지도 | 약 70분 + 선택·심화 |
+
+```text
+진단 → Lv.1 → Lv.2 → Lv.3 → Lv.4
+                 └→ (선택) Obsidian → Knowledge
+```
+
+> 소요 시간은 각 편의 README에 적힌 값이다. 한 번에 끝낼 필요는 없다 — 편마다 `progress.md`에 진도가 남아 이어서 할 수 있다.
+
+---
+
+## 어디서 시작하나
+
+| 지금 나는 | 시작 편 |
+| ---- | ---- |
+| Claude 앱만 써 봤다. Claude Code는 설치하지 않았다 | Lv.1 |
+| Claude Code로 대화는 해 봤다. CLAUDE.md나 스킬은 안 만들어 봤다 | Lv.2 |
+| CLAUDE.md와 스킬을 만들어 쓴다. 정해진 때에 혼자 도는 것은 없다 | Lv.3 |
+| 혼자 쓰는 자동화가 돌고 있다. 팀은 아직 못 쓴다 | Lv.4 |
+| 자료가 많이 쌓여 있고 찾기가 어렵다 | Obsidian → Knowledge (Lv.2 뒤) |
+
+확실하지 않으면 이 폴더를 Claude Code로 열고 `/self-assessment`를 입력한다. 10문항에 답하면 시작 편을 추천한다.
+
+---
+
+## 사용 방법
+
+| 단계 | 할 일 |
+| ---- | ---- |
+| **1** | 이 레포를 내려받아 폴더를 Claude Code로 연다 (데스크톱 앱 Code 탭, IDE 확장, 터미널 중 하나) |
+| **2** | `/self-assessment` — 시작 편을 추천받는다 |
+| **3** | 추천받은 편의 레포를 내려받아 그 폴더를 열고, 그 편의 슬래시 명령으로 시작한다 |
+| **4** | 편을 마치면 이 폴더로 돌아와 `/lesson-quiz lv2`처럼 입력해 복습한다 |
+
+| 명령 | 하는 일 |
+| ---- | ---- |
+| `/self-assessment` | 10문항 진단. 시작 편과 건너뛰어도 되는 편을 알려 준다 |
+| `/lesson-quiz <편>` | 편별 복습 퀴즈 5문항. `<편>`은 `lv1` `lv2` `lv3` `lv4` `obsidian` `knowledge` 중 하나. 틀린 문항은 다시 볼 블록을 알려 준다 |
+
+점수·등수·수료 기준은 없다. 퀴즈는 어디를 다시 볼지 알려 주는 용도다.
+
+### 편별 시작 명령
+
+| 편 | 시작 |
+| ---- | ---- |
+| Lv.1 | `claude-workshop-lv1.md` 파일을 Claude 앱에 첨부하고 "실행해줘" |
+| Lv.2 | `/session1-claude-md` → `/session2-skills` → `/session3-mcp-hooks` → `/session4-agents` → `/workshop-plugins` |
+| Lv.3 | `/session-automation` |
+| Lv.4 | `/session-team` |
+| Obsidian | `/session-obsidian` |
+| Knowledge | `/session-knowledge` |
+
+---
+
+## 이 과정이 다루는 것과 다루지 않는 것
+
+| 다룬다 | 다루지 않는다 |
+| ---- | ---- |
+| 반복 업무를 골라 끝까지 자동화하고 돌려 보는 한 바퀴 | 기능 전체 목록 — [공식 문서](https://code.claude.com/docs)를 본다 |
+| 만든 뒤의 일: 실행 기록, 고장과 복구, 결정 기록, 접을 조건 | 개발자용 예제(코드 리뷰, 배포) |
+| "다 했어요" 대신 검사 결과로 확인하는 습관, 사람이 승인하는 관문 | 프롬프트 요령 모음 |
+| 개인 자산을 팀 자산으로 넘기는 일 | 특정 회사 도구의 관리자 설정 |
+
+과정 전체에 깔린 원칙은 다섯 가지다.
+
+1. **기능이 아니라 행동.** 블록마다 남는 것은 파일이나 기록 1개다
+2. **사람이 먼저 한다.** 맡길 일은 손으로 한 번 해 보고, AI 결과를 그것과 대조한다
+3. **안전장치가 먼저, 연결은 나중.** 검사 기준과 승인 지점을 정한 뒤에 만든다
+4. **실행 기록을 매번 남긴다.** 돌지 않은 날은 기록이 있어야 보인다
+5. **멈추는 것도 성과다.** 이득이 없으면 접는다. 접을 조건을 미리 적는다
+
+---
+
+## 기업·팀으로 들을 때
+
+같은 레포를 예습 교재로 쓰고, 라이브 6회에서 팀 업무에 적용한다. 리더 세션 3회가 따로 있다.
+
+| 회 | 주제 | 예습 (산출물 1개) | 끝났을 때 |
+| ---- | ---- | ---- | ---- |
+| 1 | 도구 감각과 시작 기준선 | 진단 결과 | 개인 기준선 + 반복 업무 후보 |
+| 2 | 내 작업 환경 | 내 CLAUDE.md (Lv.2 S1) | CLAUDE.md + 스킬 1개 |
+| 3 | 문제 정의와 타당성 | 연습 업무의 단계표 (Lv.3 B0~B1) | 팀 업무 1개의 문제 정의 + 기준선 |
+| 4 | 기준 먼저, 조립, 시험 예약 | 검사 기준과 스킬 (Lv.3 B2~B3) | 시험 예약이 걸린 자동화 |
+| 5 | 기록 읽기와 고치기 | 1주 실행 기록 | 계속할지 접을지의 결정 |
+| 6 | 팀으로 넘기기 | 인계 문서 초안 (Lv.4 B0~B4) | 인수시험을 통과한 팀 표준 |
+
+| 리더 세션 | 시점 | 정하는 것 |
+| ---- | ---- | ---- |
+| ① | 1회 전 | 과정 목표, 사전 확인표, 넣어도 되는 데이터, 학습 시간, 업무 후보 |
+| ② | 3회 전 | 업무 선정 기준, 무엇을 잴지, 그라운드 룰 초안 |
+| ③ | 5회 전 | 운영 책임자, 승인이 필요한 결과물, 중단 기준 |
+
+- **시작 전에 [사전 확인표](enterprise/precheck.md)를 채운다.** 승인된 도구·데이터·설치·연결 범위에 따라 진행 방식이 정해진다
+- **외부 연결이나 예약 실행이 막힌 조직은 수동 실행형으로 진행한다.** 폴더 입출력과 수동 실행표로 같은 과정을 끝낼 수 있다
+- **Claude Code 자체를 쓸 수 없는 조직은 이 과정의 대상이 아니다**
+- 리더가 쓰는 문서 4종은 [리더 키트](leader-kit/)에 있다: [그라운드 룰](leader-kit/ground-rules.md) · [지표 워크시트](leader-kit/metrics-worksheet.md) · [위임 목록](leader-kit/delegation-list.md) · [20분 팀 점검](leader-kit/team-check-20min.md)
+
+---
+
+## 템플릿 색인
+
+각 편에 든 양식(CLAUDE.md, 스킬, 훅, 플러그인, 검사 기준, 실행 기록, 인계 문서…)을 한곳에서 찾으려면 [CATALOG.md](CATALOG.md)를 본다.
+
+## 파일 구조
+
+```text
+claude-workshop/
+├── README.md                  ← 로드맵 (이 문서)
+├── CATALOG.md                 ← 편별 템플릿 색인
+├── enterprise/
+│   └── precheck.md            ← 기업용 사전 확인표
+├── leader-kit/                ← 리더 문서 4종
+│   ├── ground-rules.md
+│   ├── metrics-worksheet.md
+│   ├── delegation-list.md
+│   └── team-check-20min.md
+├── scripts/
+│   └── check_hub.py           ← 구조 검사
+└── .claude/skills/
+    ├── self-assessment/       ← /self-assessment
+    └── lesson-quiz/           ← /lesson-quiz <편>
+        └── references/        ← 편별 문제 6종
+```
+
+## 문제 해결
+
+| 증상 | 확인할 것 |
+| ---- | ---- |
+| `/self-assessment`가 목록에 없다 | 이 레포의 **폴더**를 열었는지 (파일 하나가 아니라). 연 뒤 새 대화를 시작한다 |
+| `/lesson-quiz`가 편을 묻는다 | 뒤에 편 이름을 붙이지 않았다. 묻는 대로 고르면 된다 |
+| 진단 결과가 실제와 다르다 | 진단은 추천이다. "어디서 시작하나" 표를 보고 직접 고른다 |
+| 편의 화면·메뉴 이름이 교재와 다르다 | Claude Code는 자주 바뀐다. [공식 문서](https://code.claude.com/docs)에서 현재 이름을 확인한다 |
+
+---
+
+## 만든 사람
+
+**김동일 (Dongil Kim)**
+
+- Email: <hello@dongil.kim>
+- LinkedIn: <https://www.linkedin.com/in/hellodongilkim/>
+- GitHub: <https://github.com/hello-dongil-kim/>

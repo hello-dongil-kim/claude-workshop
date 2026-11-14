@@ -1,0 +1,7 @@
+# 학습자가 만드는 파일 (루트 한정)
+/assessment.md
+/quiz-log.md
+
+# Python
+__pycache__/
+*.pyc
