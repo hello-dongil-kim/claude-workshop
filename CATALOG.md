@@ -20,7 +20,11 @@
 | 예약 없이 정해진 때에 손으로 돌리고 싶다 | `manual-run-sheet.md` | Lv.3 B6 |
 | 바꾼 것과 이유를 남기고 싶다 | `decision-log.md` | Lv.3 B7 |
 | 자동화가 정말 이득인지 비교하고 싶다 | `before-after.md` | Lv.3 B3·B7 |
-| 팀에 넘길 것과 넘기는 법을 정리하고 싶다 | Lv.4 레포의 `templates/` (자산 목록, 팀 규칙, 운영 책임표, 인계 문서, 인수시험 기록) | Lv.4 |
+| 팀에 넘길 것을 고르고 싶다 | `asset-list.md` | Lv.4 B0 |
+| 팀 공용 규칙 파일을 쓰고 싶다 | `team-claude-md.md` | Lv.4 B1 |
+| 공용 폴더의 정본·민감 자료 규칙을 정하고 싶다 | `folder-rules.md` | Lv.4 B3 |
+| 담당자와 중단 조건을 적어 두고 싶다 | `ownership.md` | Lv.4 B4 |
+| 다른 사람이 문서만 보고 돌리게 하고 싶다 | `handover.md`, `acceptance-test.md` | Lv.4 B5 |
 | Vault용 CLAUDE.md를 쓰고 싶다 | `claude-md-template.md` | Obsidian B3 |
 | 노트·클리핑의 형식을 맞추고 싶다 | `note-template.md`, `clipping-template.md` | Obsidian B1·B4 |
 | Vault의 지도와 운영 기록을 두고 싶다 | `index-template.md`, `log-template.md` | Obsidian B5 |
@@ -70,7 +74,20 @@
 
 ### Lv.4 — [claude-workshop-team](https://github.com/hello-dongil-kim/claude-workshop-team)
 
-스킬 `session-team`. 양식은 그 레포의 `templates/`에 있다: 넘길 자산 목록, 팀 CLAUDE.md 초안, 공용 폴더 규칙, 운영 책임표, 인계 문서, 인수시험 기록, 그라운드 룰 초안. Lv.3 산출물이 없는 사람을 위한 시작 자산은 `samples/starter/`에 있다.
+스킬 `session-team`. Lv.3 산출물이 없는 사람을 위한 시작 자산은 레포의 `samples/starter/`에 있다.
+
+| 블록 | 양식 | 무엇 |
+| ---- | ---- | ---- |
+| B0 | `asset-list.md` | 넘길 자산 목록 |
+| B1 | `team-claude-md.md` | 팀 규칙 파일 초안 |
+| B3 | `folder-rules.md` | 공용 폴더 규칙: 정본, 민감 자료 분리 |
+| B4 | `ownership.md` | 운영 책임표: 정·부 담당자, 유지 시간, 중단·폐기 조건 |
+| B5 | `handover.md` | 인계 문서 |
+| B5 | `acceptance-test.md` | 인수시험 기록 |
+| B6 | `ground-rules.md` | (선택) 팀 그라운드 룰 초안 |
+| 전체 | `progress-template.md` | 진도 기록 |
+
+B2(플러그인으로 묶어 건네기)는 양식 없이 폴더를 직접 만든다.
 
 ### Obsidian — [claude-workshop-obsidian](https://github.com/hello-dongil-kim/claude-workshop-obsidian)
 
