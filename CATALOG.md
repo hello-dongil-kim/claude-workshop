@@ -19,7 +19,7 @@
 | 돌 때마다 기록을 남기고 싶다 | `run-log.md` | Lv.3 B5 |
 | 예약 없이 정해진 때에 손으로 돌리고 싶다 | `manual-run-sheet.md` | Lv.3 B6 |
 | 바꾼 것과 이유를 남기고 싶다 | `decision-log.md` | Lv.3 B7 |
-| 자동화가 정말 이득인지 비교하고 싶다 | `before-after.md` | Lv.3 B7 |
+| 자동화가 정말 이득인지 비교하고 싶다 | `before-after.md` | Lv.3 B3·B7 |
 | 팀에 넘길 것과 넘기는 법을 정리하고 싶다 | Lv.4 레포의 `templates/` (자산 목록, 팀 규칙, 운영 책임표, 인계 문서, 인수시험 기록) | Lv.4 |
 | Vault용 CLAUDE.md를 쓰고 싶다 | `claude-md-template.md` | Obsidian B3 |
 | 노트·클리핑의 형식을 맞추고 싶다 | `note-template.md`, `clipping-template.md` | Obsidian B1·B4 |
@@ -63,7 +63,7 @@
 | B5 | `run-log.md` | 실행 기록: 완료 / 완료·0건 / 멈춤 |
 | B6 | `manual-run-sheet.md` | 수동 실행표 |
 | B7 | `decision-log.md` | 결정 로그 (D1, D2…) |
-| B7 | `before-after.md` | 전후 비교표 + 접을 조건 |
+| B3·B7 | `before-after.md` | 전후 비교표 — B3에서 실행·검토·수정 시간을 재서 적고, B7에서 최종 비교와 판정 + 접을 조건 |
 | 전체 | `progress-template.md` | 진도 기록 |
 
 이 여덟 가지는 자기 업무에 그대로 다시 쓴다. 옮겨 쓸 때 바꿀 곳은 레포의 `references/apply-guide.md`에 있다.
