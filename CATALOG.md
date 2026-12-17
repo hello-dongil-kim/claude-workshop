@@ -70,7 +70,7 @@
 | B3·B7 | `before-after.md` | 전후 비교표 — B3에서 실행·검토·수정 시간을 재서 적고, B7에서 최종 비교와 판정 + 접을 조건 |
 | 전체 | `progress-template.md` | 진도 기록 |
 
-이 여덟 가지는 자기 업무에 그대로 다시 쓴다. 옮겨 쓸 때 바꿀 곳은 레포의 `references/apply-guide.md`에 있다.
+진도 기록을 뺀 여덟 가지는 자기 업무에 그대로 다시 쓴다. 옮겨 쓸 때 바꿀 곳은 레포의 [`.claude/skills/session-automation/references/apply-guide.md`](https://github.com/hello-dongil-kim/claude-workshop-automation/blob/main/.claude/skills/session-automation/references/apply-guide.md)에 있다.
 
 ### Lv.4 — [claude-workshop-team](https://github.com/hello-dongil-kim/claude-workshop-team)
 
