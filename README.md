@@ -1,7 +1,8 @@
 # Claude Workshop — 로드맵
 
 > **대상:** 비개발 실무자(기획·디자인·마케팅·운영)와 그 팀의 리더
-> **형식:** 편마다 레포 하나. 폴더를 열고 슬래시 명령 하나를 입력하면 튜터가 설명 → 실습 → 퀴즈 순으로 진행한다
+> **형식:** 편마다 레포 하나. 폴더를 열고 슬래시 명령 하나를 입력하면 튜터가 설명 → 실습 → 퀴즈 순으로 진행한다 (Lv.1만 Claude 대화에 교재 파일을 첨부한다)
+> **Claude를 처음 쓴다면:** [Lv.1 README의 "처음이라면"](https://github.com/hello-dongil-kim/claude-workshop-lv1#처음이라면--여기서부터)부터 시작한다. 진단은 건너뛴다
 > **이 레포의 역할:** 어디서 시작할지 정하고(진단), 편을 고르고, 끝낸 편을 복습한다. 수업 내용은 각 편의 레포에 있다
 
 기능을 쓰는 법에서 끝나지 않는다. 내 작업 환경을 갖추고, 반복 업무 하나를 끝까지 자동화해 돌려 보고, 그것을 팀이 쓰는 표준으로 넘기는 데까지 간다.
@@ -12,8 +13,8 @@
 
 | 단계 | 끝났을 때 손에 남는 것 | 편 | 소요 | 선행 |
 | ---- | ---- | ---- | ---- | ---- |
-| **0. 진단** | 내 시작 편 | 이 레포 — `/self-assessment` | 약 5분 | 없음 |
-| **1. 개인 환경** | Claude Code 설치, 첫 대화 | [Lv.1 — Claude Code를 시작하기 전에](https://github.com/hello-dongil-kim/claude-workshop-lv1) | 약 100분 | Claude 앱을 써 봤다. 설치 실습부터는 Claude Code를 쓸 수 있는 유료 계정이 필요하다 |
+| **0. 진단** (선택) | 내 시작 편 | 이 레포 — `/self-assessment` | 약 5분 | Claude Code가 설치돼 있어야 한다. 처음이면 건너뛰고 Lv.1부터 |
+| **1. 개인 환경** | Claude Code 설치, 첫 대화 | [Lv.1 — Claude Code를 시작하기 전에](https://github.com/hello-dongil-kim/claude-workshop-lv1) | 약 100분 | 없음. Claude를 처음 써도 된다. Part 1~7은 무료 계정으로 시작할 수 있다. Part 9의 로그인부터는 Claude Code가 포함된 구독이나 쓴 만큼 요금을 내는 Claude Console 계정이 필요하다 |
 | | CLAUDE.md, 스킬 1개 | [Lv.2 — Claude Code 확장](https://github.com/hello-dongil-kim/claude-workshop-lv2) | 필수 약 81분 (S1·S2) + 선택 약 90분 (S3·S4·WS) | Lv.1 |
 | **2. 업무 자동화 1개** | 도는 자동화(예약 또는 수동 실행표) + 실행 기록 + 전후 비교 | [Lv.3 — 업무 자동화 한 바퀴](https://github.com/hello-dongil-kim/claude-workshop-automation) | 약 165분 + 선택 15분 | Lv.2 |
 | **3. 팀 표준** | 팀 규칙 초안, 배포 꾸러미(플러그인 또는 공용 폴더용), 인계 문서와 인수시험 기록 | [Lv.4 — 팀으로 넘기기](https://github.com/hello-dongil-kim/claude-workshop-team) | 약 110분 + 선택 15분 | Lv.3 |
@@ -26,8 +27,8 @@
 | [Knowledge — 두 번째 뇌 II](https://github.com/hello-dongil-kim/claude-workshop-knowledge) | 의미 검색과 주제 지도 | 기본 약 70분 + 선택 약 25분 + 심화 약 30분 |
 
 ```text
-진단 → Lv.1 → Lv.2 → Lv.3 → Lv.4
-                 └→ (선택) Obsidian → Knowledge
+Lv.1 → Lv.2 → Lv.3 → Lv.4          (Claude Code를 이미 쓰면 진단으로 시작 편을 고른다)
+          └→ (선택) Obsidian → Knowledge
 ```
 
 > 소요 시간은 편을 설계할 때 잡은 추정값이다. 실제로 재 본 값이 아니다. 한 번에 끝낼 필요는 없다 — Lv.2부터는 편마다 `progress.md`에 진도가 남아 이어서 할 수 있다. Lv.1은 Claude 앱에서 진행해 파일로 남지 않으므로, 끝낸 파트를 직접 적어 두고 다음에 알려 준다.
@@ -38,7 +39,7 @@
 
 | 지금 나는 | 시작 편 |
 | ---- | ---- |
-| Claude 앱만 써 봤다. Claude Code는 설치하지 않았다 | Lv.1 |
+| Claude를 처음 쓴다. 또는 앱만 써 봤고 Claude Code는 설치하지 않았다 | Lv.1 |
 | Claude Code로 대화는 해 봤다. CLAUDE.md나 스킬은 안 만들어 봤다 | Lv.2 |
 | CLAUDE.md와 스킬을 만들어 쓴다. 정해진 때에 혼자 도는 것은 없다 | Lv.3 |
 | 혼자 쓰는 자동화가 돌고 있다. 팀은 아직 못 쓴다 | Lv.4 |
