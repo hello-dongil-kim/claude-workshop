@@ -19,6 +19,7 @@
 | 돌 때마다 기록을 남기고 싶다 | `run-log.md` | Lv.3 B5 |
 | 예약 없이 정해진 때에 손으로 돌리고 싶다 | `manual-run-sheet.md` | Lv.3 B6 |
 | 바꾼 것과 이유를 남기고 싶다 | `decision-log.md` | Lv.3 B7 |
+| 배운 것을 내 업무에 혼자 옮겨 보고 싶다 | `capstone-record.md` (과제 문서는 `.claude/skills/session-automation/references/apply-guide.md`) | Lv.3 마무리 과제 |
 | 자동화가 정말 이득인지 비교하고 싶다 | `before-after.md` | Lv.3 B3·B7 |
 | 팀에 넘길 것을 고르고 싶다 | `asset-list.md` | Lv.4 B0 |
 | 팀 공용 규칙 파일을 쓰고 싶다 | `team-claude-md.md` | Lv.4 B1 |
@@ -68,9 +69,10 @@
 | B6 | `manual-run-sheet.md` | 수동 실행표 |
 | B7 | `decision-log.md` | 결정 로그 (D1, D2…) |
 | B3·B7 | `before-after.md` | 전후 비교표 — B3에서 실행·검토·수정 시간을 재서 적고, B7에서 최종 비교와 판정 + 접을 조건 |
+| 마무리 과제 | `capstone-record.md` | 내 업무로 한 바퀴 돈 뒤 남기는 완료 기록 (숫자와 예/아니오만) |
 | 전체 | `progress-template.md` | 진도 기록 |
 
-진도 기록을 뺀 여덟 가지는 자기 업무에 그대로 다시 쓴다. 옮겨 쓸 때 바꿀 곳은 레포의 [`.claude/skills/session-automation/references/apply-guide.md`](https://github.com/hello-dongil-kim/claude-workshop-automation/blob/main/.claude/skills/session-automation/references/apply-guide.md)에 있다.
+완료 기록과 진도 기록을 뺀 여덟 가지는 자기 업무에 그대로 다시 쓴다. 마무리 과제의 규칙과 옮겨 쓸 때 바꿀 곳은 레포의 [`.claude/skills/session-automation/references/apply-guide.md`](https://github.com/hello-dongil-kim/claude-workshop-automation/blob/main/.claude/skills/session-automation/references/apply-guide.md)에 있다.
 
 ### Lv.4 — [claude-workshop-team](https://github.com/hello-dongil-kim/claude-workshop-team)
 

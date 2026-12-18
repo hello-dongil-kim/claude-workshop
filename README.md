@@ -16,8 +16,8 @@
 | **0. 진단** (선택) | 내 시작 편 | 이 레포 — `/self-assessment` | 약 5분 | Claude Code가 설치돼 있어야 한다. 처음이면 건너뛰고 Lv.1부터 |
 | **1. 개인 환경** | Claude Code 설치, 첫 대화 | [Lv.1 — Claude Code를 시작하기 전에](https://github.com/hello-dongil-kim/claude-workshop-lv1) | 약 100분 | 없음. Claude를 처음 써도 된다. Part 1~7은 무료 계정으로 시작할 수 있다. Part 9의 로그인부터는 Claude Code가 포함된 구독이나 쓴 만큼 요금을 내는 Claude Console 계정이 필요하다 |
 | | CLAUDE.md, 스킬 1개 | [Lv.2 — Claude Code 확장](https://github.com/hello-dongil-kim/claude-workshop-lv2) | 필수 약 81분 (S1·S2) + 선택 약 90분 (S3·S4·WS) | Lv.1 |
-| **2. 업무 자동화 1개** | 도는 자동화(예약 또는 수동 실행표) + 실행 기록 + 전후 비교 | [Lv.3 — 업무 자동화 한 바퀴](https://github.com/hello-dongil-kim/claude-workshop-automation) | 약 165분 + 선택 15분 | Lv.2 |
-| **3. 팀 표준** | 팀 규칙 초안, 배포 꾸러미(플러그인 또는 공용 폴더용), 인계 문서와 인수시험 기록 | [Lv.4 — 팀으로 넘기기](https://github.com/hello-dongil-kim/claude-workshop-team) | 약 110분 + 선택 15분 | Lv.3 |
+| **2. 업무 자동화 1개** | 연습 업무로 도는 자동화(예약 또는 수동 실행표) + 실행 기록 + 전후 비교. 그 뒤 내 업무로 혼자 해 보는 마무리 과제(시간 밖) | [Lv.3 — 업무 자동화 한 바퀴](https://github.com/hello-dongil-kim/claude-workshop-automation) | 약 165분 + 선택 15분 | Lv.2 |
+| **3. 팀 표준** | 팀 규칙 초안, 배포 꾸러미(플러그인 또는 공용 폴더용), 인계 문서와 인수시험 기록 | [Lv.4 — 팀으로 넘기기](https://github.com/hello-dongil-kim/claude-workshop-team) | 약 110분 + 선택 15분 | Lv.3의 연습 산출물 (없으면 Lv.4에 든 시작 자산). 마무리 과제는 선행 조건이 아니다 |
 
 **선택 분기** — 고른 업무가 쌓인 자료를 읽거나 찾아야 할 때 듣는다. Obsidian은 Lv.2 뒤라면 언제든 된다. Knowledge는 **운영 중인 Vault**가 있어야 하고, Obsidian의 선택 블록 B7(나만의 수집 스킬)까지 했거나 스킬을 직접 만들어 본 사람이 전제다.
 
